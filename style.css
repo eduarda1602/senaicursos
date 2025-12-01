@@ -1,29 +1,96 @@
-*{
+* {
     margin: 0;
     padding: 0;
 }
-body{
-    background-color:#fff;
+
+body {
+    background-color: #fff;
 }
+
 li a {
     text-decoration: none;
     font-size: 20px;
-    color:black;
+    color: black;
 
 }
-#logo-senai{
+
+li {
+    list-style: none;
+}
+
+#logo-senai {
     height: 55px;
     width: 95px;
 }
-.menu{
+
+.menu {
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-around;
+
 }
-.caixa{
+
+.caixa-curso {
     padding: 20px;
     margin: 15px;
     border-color: black;
+    border: 1px solid black;
+    width: 300px;
+    height: 280px;
+
+}
+.top-categoria{
+    border: 1px solid black;
+    display: flex;
+    flex-direction: row;
     border-radius: 20px;
+    padding: 5px;
+}
+.categoria{
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 12px;
+}
+.botao{
+display: flex;
+margin: 5px;
+padding: 5px;
+flex-direction: column;
+align-items: center;
+
+}
+.btn-saiba{
+margin: 5px;
+border-radius: 20px;
+width: 120px;
+height: 20px;
+font-weight: bold;
+font-size: 13px;
+background-color: #fff;
+color: red;
+
+}
+.btn-cancelar{
+margin: 5px;
+border-radius: 20px;
+width: 120px;
+height: 20px;
+font-weight: bold;
+font-size: 13px;
+background-color:red;
+color:#fff;
+}
+.titulo{
+    font-weight: bolder;
+    font-size: 25px;
+    padding: 3px 0;
+}
+.carga{
+    display: flex;
+    flex-direction: row;
+
 }
