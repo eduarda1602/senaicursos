@@ -38,6 +38,7 @@ li {
     border: 1px solid black;
     width: 300px;
     height: 280px;
+    
 
 }
 .top-categoria{
@@ -84,6 +85,23 @@ font-size: 13px;
 background-color:red;
 color:#fff;
 }
+section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 10px;
+}
+main{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 10px 80px;
+    gap: 20px;
+}
+
+
 .titulo{
     font-weight: bolder;
     font-size: 25px;
@@ -93,4 +111,31 @@ color:#fff;
     display: flex;
     flex-direction: row;
 
+}
+footer{
+width: 100%;
+background-color: black;
+color: #fff;
+}
+.lista-footer{
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 444444 1 px solid;
+}
+.titulo-footer{
+    font-weight: bold;
+    font-size: 20px;
+}
+.texto-footer{
+    font-size: 12px;
+}
+.direitos-footer{
+    gap: 5px;
+    display: flex;
+    justify-content: center;
+
+}
+.final{
+    font-size: 12px;
+    margin: 5px;
 }
